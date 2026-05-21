@@ -1,0 +1,29 @@
+{
+    "server": {
+        "url": "ws://localhost:8765",
+        "url_production": "wss://seu-servidor.onrender.com",
+        "reconnect_attempts": 5,
+        "reconnect_delay": 2.0
+    },
+    "window": {
+        "width": 1024,
+        "height": 768,
+        "fps": 60,
+        "fullscreen": false,
+        "resizable": true
+    },
+    "audio": {
+        "music_volume": 0.5,
+        "sfx_volume": 0.7,
+        "muted": false
+    },
+    "game": {
+        "show_fps": false,
+        "interpolation": true,
+        "spectator_delay": 1.0
+    },
+    "user": {
+        "paddle_skin": "white",
+        "ball_skin": "classic"
+    }
+}
